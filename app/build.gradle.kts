@@ -77,14 +77,6 @@ dependencies {
     // ---------------- COIL ----------------
     implementation(libs.coil.compose)
 
-    // ---------------- TENSORFLOW LITE (with namespace conflict fix) ----------------
-    implementation(libs.tensorflow.lite) {
-        exclude(group = "org.tensorflow", module = "tensorflow-lite-api")
-    }
-    implementation(libs.tensorflow.lite.support) {
-        exclude(group = "org.tensorflow", module = "tensorflow-lite-support-api")
-    }
-
     // ---------------- TESTING ----------------
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
